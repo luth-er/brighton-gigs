@@ -5,7 +5,7 @@
     "venue": "Caroline of Brunswick",
     "link": "https://carolineofbrunswick.co.uk/events/tbc-844-841-538-700-183-304-927-129-549-387-697-221-273-182/",
     "dateUnix": 1767830400000,
-    "scrapedAt": "2026-12-17T09:19:31.097Z",
+    "scrapedAt": "2026-12-18T09:12:33.559Z",
     "scraper": "CarolineOfBrunswickScraper"
   },
   {
@@ -14,7 +14,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/L17-brighton-dome-backstage-tours/",
     "dateUnix": 1795777200000,
-    "scrapedAt": "2026-12-17T09:19:28.640Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -23,7 +23,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/LMz-crafty-christmas-fabulous-festive-shadow-lanterns/",
     "dateUnix": 1797073200000,
-    "scrapedAt": "2026-12-17T09:19:28.641Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -32,7 +32,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/LM3-crafty-christmas-wonderful-winter-in-a-box/",
     "dateUnix": 1797159600000,
-    "scrapedAt": "2026-12-17T09:19:28.641Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -41,71 +41,8 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/Lnk-ceilidh-the-musical/",
     "dateUnix": 1797363000000,
-    "scrapedAt": "2026-12-17T09:19:28.641Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
-  },
-  {
-    "title": "Polite Bureaux",
-    "date": "Thu, 17 Dec 2026",
-    "venue": "Green Door Store",
-    "link": "https://thegreendoorstore.co.uk/events/polite-bureaux/",
-    "dateUnix": 1797465600000,
-    "scrapedAt": "2026-12-17T09:19:24.159Z",
-    "scraper": "GreenDoorScraper"
-  },
-  {
-    "title": "Scared Little Toaster",
-    "date": "Thu, 17 Dec 2026",
-    "venue": "Rossi Bar",
-    "link": "https://therossibar.co.uk/events/scared-little-toaster/",
-    "dateUnix": 1797465600000,
-    "scrapedAt": "2026-12-17T09:19:27.167Z",
-    "scraper": "RossiBarScraper"
-  },
-  {
-    "title": "JUGSY MALONE (FREE!)",
-    "date": "17 Dec 2026",
-    "venue": "Caroline of Brunswick",
-    "link": "https://carolineofbrunswick.co.uk/events/sunsetsounds-532-553-175-162-464-133-388-776-792-371-673-759-547/",
-    "dateUnix": 1797465600000,
-    "scrapedAt": "2026-12-17T09:19:31.095Z",
-    "scraper": "CarolineOfBrunswickScraper"
-  },
-  {
-    "title": "CABARET LAB: XMAS 8 (FREE!)",
-    "date": "17 Dec 2026",
-    "venue": "Caroline of Brunswick",
-    "link": "https://carolineofbrunswick.co.uk/events/cabaret-lab-free-250-976-227-595-366-854-785/",
-    "dateUnix": 1797465600000,
-    "scrapedAt": "2026-12-17T09:19:31.095Z",
-    "scraper": "CarolineOfBrunswickScraper"
-  },
-  {
-    "title": "Komedia Christmas Party",
-    "date": "Thu 17 Dec 2026",
-    "venue": "Komedia",
-    "link": "https://www.komedia.co.uk/shows/komedia-christmas-party/?eid=20599",
-    "dateUnix": 1797465600000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
-    "scraper": "KomediaScraper"
-  },
-  {
-    "title": "The Witchcraft and Vagrancy Act: A Folk Horror Christmas",
-    "date": "Thu 17 Dec 2026",
-    "venue": "Komedia",
-    "link": "https://www.komedia.co.uk/shows/the-witchcraft-and-vagrancy-act-folk-horror-christmas/?eid=20375",
-    "dateUnix": 1797465600000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
-    "scraper": "KomediaScraper"
-  },
-  {
-    "title": "Collect Paul &#8211; Collect Call perform the songs of Paul McCartney",
-    "date": "2026-12-17T19:30",
-    "venue": "Hope & Ruin",
-    "link": "https://www.hope.pub/event/collect-paul-collect-call-perform-the-songs-of-paul-mccartney/",
-    "dateUnix": 1797535800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
-    "scraper": "HopeRuinScraper"
   },
   {
     "title": "Nagaski Dog",
@@ -113,7 +50,7 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/nagaski-dog/",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:24.160Z",
+    "scrapedAt": "2026-12-18T09:12:27.516Z",
     "scraper": "GreenDoorScraper"
   },
   {
@@ -122,17 +59,8 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/party-4-u-4/",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:24.160Z",
+    "scrapedAt": "2026-12-18T09:12:27.517Z",
     "scraper": "GreenDoorScraper"
-  },
-  {
-    "title": "Treehouse presents… Sailing Moon & Fred Hills Quartet",
-    "date": "Fri 18th Dec",
-    "venue": "The Rose Hill",
-    "link": "https://therosehill.co.uk/event/treehouse-presents-sailing-moon-fred-hills-quartet/",
-    "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:27.388Z",
-    "scraper": "RoseHillScraper"
   },
   {
     "title": "Step Into Christmas",
@@ -140,7 +68,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2026/step-into-christmas/",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.236Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -149,7 +77,7 @@
     "venue": "Caroline of Brunswick",
     "link": "https://carolineofbrunswick.co.uk/events/joshiwoshi-556-419/",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:31.095Z",
+    "scrapedAt": "2026-12-18T09:12:33.557Z",
     "scraper": "CarolineOfBrunswickScraper"
   },
   {
@@ -158,7 +86,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/club/NoScrubsXmasParty",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:32.367Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -167,7 +95,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=20770",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -176,7 +104,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=20771",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -185,7 +113,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=20814",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -194,7 +122,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/joe-black-friends-a-not-completely-christmas-kabarett/?eid=21636",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -203,7 +131,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-christmas-party/?eid=20600",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -212,7 +140,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/joe-black-friends-a-not-completely-christmas-kabarett/?eid=21562",
     "dateUnix": 1797552000000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -221,7 +149,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/80s-hifi-christmas-party",
     "dateUnix": 1797620400000,
-    "scrapedAt": "2026-12-17T09:19:23.130Z",
+    "scrapedAt": "2026-12-18T09:12:26.852Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -230,7 +158,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/call-me-franco-album-launch/",
     "dateUnix": 1797622200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -239,7 +167,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/LGD-organoke/",
     "dateUnix": 1797622200000,
-    "scrapedAt": "2026-12-17T09:19:28.641Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -248,7 +176,7 @@
     "venue": "Fortune of War",
     "link": "https://www.fortuneofwar.pub/events-2/2023/4/1/ben-gc-pnse3-3s7ba-9sfpg-j9ax6-tr75p-csgmh-l9hb8-dpdxx-6kt6f-2x44m-wn2cj-8rcab-7r3rx-gbs4y-rmpan-px9tm-5tp4j-pl9y9-h6hel-5kz5h",
     "dateUnix": 1797624000722,
-    "scrapedAt": "2026-12-17T09:19:38.465Z",
+    "scrapedAt": "2026-12-18T09:12:40.263Z",
     "scraper": "FortuneOfWarScraper"
   },
   {
@@ -257,7 +185,7 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/it-is-still-1985-16/",
     "dateUnix": 1797638400000,
-    "scrapedAt": "2026-12-17T09:19:24.160Z",
+    "scrapedAt": "2026-12-18T09:12:27.517Z",
     "scraper": "GreenDoorScraper"
   },
   {
@@ -266,7 +194,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/a-seance-for-the-solstice-with-burd-ellen-jodie-lowther-winter-2026/",
     "dateUnix": 1797638400000,
-    "scrapedAt": "2026-12-17T09:19:27.388Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -275,7 +203,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2026/the-bootleg-beatles/",
     "dateUnix": 1797638400000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.236Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -284,7 +212,7 @@
     "venue": "Caroline of Brunswick",
     "link": "https://carolineofbrunswick.co.uk/events/private-hire-353-107-382-244-500-659-194-269-579-609-108-672-356-528-877-551-625-678-867-169-432-110-230-360-194-538-832-509-442-238-447-780-950-845-952-145-445-162-505-106-585-172-717-385-327-655-17/",
     "dateUnix": 1797638400000,
-    "scrapedAt": "2026-12-17T09:19:31.096Z",
+    "scrapedAt": "2026-12-18T09:12:33.558Z",
     "scraper": "CarolineOfBrunswickScraper"
   },
   {
@@ -293,7 +221,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/divinechaos",
     "dateUnix": 1797638400000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -302,7 +230,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/longnose-puppets-presents-penguin/?eid=20426",
     "dateUnix": 1797638400000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -311,7 +239,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lovers-ii-friends-90s-00s-day-party/?eid=20257",
     "dateUnix": 1797638400000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -320,7 +248,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-christmas-party/?eid=20601",
     "dateUnix": 1797638400000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -329,7 +257,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/spellbound/?eid=19570",
     "dateUnix": 1797638400000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -338,7 +266,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/dec-19-nina-winderlind",
     "dateUnix": 1797638400000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.431Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -347,7 +275,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/LxN-the-snowman/",
     "dateUnix": 1797687000000,
-    "scrapedAt": "2026-12-17T09:19:28.641Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -356,7 +284,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/Ln4-christmas-craft-and-chat-wonderful-winter-in-a-box/",
     "dateUnix": 1797694200000,
-    "scrapedAt": "2026-12-17T09:19:28.641Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -365,7 +293,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/absolute-bowie-christmas-special",
     "dateUnix": 1797706800000,
-    "scrapedAt": "2026-12-17T09:19:23.130Z",
+    "scrapedAt": "2026-12-18T09:12:26.852Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -374,7 +302,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/st-ll-big-lemon-bats-feet/",
     "dateUnix": 1797708600000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -383,7 +311,7 @@
     "venue": "Fortune of War",
     "link": "https://www.fortuneofwar.pub/events-2/2023/4/1/ben-gc-pnse3-3s7ba-9sfpg-j9ax6-tr75p-csgmh-l9hb8-dpdxx-6kt6f-2x44m-wn2cj-8rcab-7r3rx-gbs4y-rmpan-px9tm-5tp4j-pl9y9-h6hel",
     "dateUnix": 1797710400722,
-    "scrapedAt": "2026-12-17T09:19:38.465Z",
+    "scrapedAt": "2026-12-18T09:12:40.263Z",
     "scraper": "FortuneOfWarScraper"
   },
   {
@@ -392,7 +320,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2026/jamie-t/",
     "dateUnix": 1797724800000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.236Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -401,7 +329,7 @@
     "venue": "Caroline of Brunswick",
     "link": "https://carolineofbrunswick.co.uk/events/sunsetsounds-532-553-175-162-464-133-388-776-792-371-673-759/",
     "dateUnix": 1797724800000,
-    "scrapedAt": "2026-12-17T09:19:31.096Z",
+    "scrapedAt": "2026-12-18T09:12:33.558Z",
     "scraper": "CarolineOfBrunswickScraper"
   },
   {
@@ -410,7 +338,7 @@
     "venue": "Caroline of Brunswick",
     "link": "https://carolineofbrunswick.co.uk/events/sunsetsounds-532-553-175-162-464-133-388-776-792-371-673/",
     "dateUnix": 1797724800000,
-    "scrapedAt": "2026-12-17T09:19:31.097Z",
+    "scrapedAt": "2026-12-18T09:12:33.558Z",
     "scraper": "CarolineOfBrunswickScraper"
   },
   {
@@ -419,7 +347,7 @@
     "venue": "Caroline of Brunswick",
     "link": "https://carolineofbrunswick.co.uk/events/private-hire-353-107-382-244-500-659-194-269-579-609-108-672-356-528-877-551-625-678-867-169-432-110-230-360-194-538-832-509-442-238-447-780-950-845-952-145-445-162-505-106-585-172-717-385-327-655-1-6/",
     "dateUnix": 1797724800000,
-    "scrapedAt": "2026-12-17T09:19:31.097Z",
+    "scrapedAt": "2026-12-18T09:12:33.558Z",
     "scraper": "CarolineOfBrunswickScraper"
   },
   {
@@ -428,7 +356,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-puppet-folk-experience-christmas-show/?eid=21505",
     "dateUnix": 1797724800000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.372Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -437,7 +365,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/longnose-puppets-presents-penguin/?eid=20427",
     "dateUnix": 1797724800000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -446,7 +374,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-puppet-folk-experience-christmas-show/?eid=21474",
     "dateUnix": 1797724800000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -455,7 +383,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/uk-queen/?eid=20646",
     "dateUnix": 1797724800000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -464,7 +392,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/leslie-blooms-1988-christmas-variety-tv-special-live/?eid=21758",
     "dateUnix": 1797724800000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -473,7 +401,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/LXQ-the-adventures-of-the-little-red-hen/",
     "dateUnix": 1797764400000,
-    "scrapedAt": "2026-12-17T09:19:28.641Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -482,7 +410,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/LnP-christmas-craft-and-chat-fabulous-festive-shadow-lantern/",
     "dateUnix": 1797780600000,
-    "scrapedAt": "2026-12-17T09:19:28.641Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -491,7 +419,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/the-smyths",
     "dateUnix": 1797795000000,
-    "scrapedAt": "2026-12-17T09:19:23.130Z",
+    "scrapedAt": "2026-12-18T09:12:26.853Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -500,7 +428,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/L1W-live-at-christmas/",
     "dateUnix": 1797795000000,
-    "scrapedAt": "2026-12-17T09:19:28.641Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -509,7 +437,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/longnose-puppets-presents-penguin/?eid=20438",
     "dateUnix": 1797811200000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -518,7 +446,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/longnose-puppets-presents-penguin/?eid=20439",
     "dateUnix": 1797811200000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -527,7 +455,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/suspiciously-elvis-christmas-special/?eid=20615",
     "dateUnix": 1797811200000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -536,7 +464,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/longnose-puppets-presents-penguin/?eid=20440",
     "dateUnix": 1797897600000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -545,7 +473,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/longnose-puppets-presents-penguin/?eid=20441",
     "dateUnix": 1797897600000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -554,7 +482,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/do-all-the-christmas-things/?eid=20410",
     "dateUnix": 1797897600000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -563,7 +491,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/resident-presents-the-script",
     "dateUnix": 1797958800000,
-    "scrapedAt": "2026-12-17T09:19:23.131Z",
+    "scrapedAt": "2026-12-18T09:12:26.853Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -572,7 +500,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/the-script",
     "dateUnix": 1797969600000,
-    "scrapedAt": "2026-12-17T09:19:23.131Z",
+    "scrapedAt": "2026-12-18T09:12:26.853Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -581,7 +509,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/longnose-puppets-presents-penguin/?eid=20442",
     "dateUnix": 1797984000000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -590,7 +518,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/longnose-puppets-presents-penguin/?eid=20443",
     "dateUnix": 1797984000000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -599,7 +527,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/do-all-the-christmas-things/?eid=20411",
     "dateUnix": 1797984000000,
-    "scrapedAt": "2026-12-17T09:19:37.500Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -608,7 +536,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/LXO-duck-pond/",
     "dateUnix": 1798054200000,
-    "scrapedAt": "2026-12-17T09:19:28.642Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -617,7 +545,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/longnose-puppets-presents-penguin/?eid=20428",
     "dateUnix": 1798070400000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -626,7 +554,7 @@
     "venue": "Caroline of Brunswick",
     "link": "https://carolineofbrunswick.co.uk/events/private-hire-573-688-977-563-799-716-869-395-925-200-183-590-932-619-107-211-855-429-851-127/",
     "dateUnix": 1798156800000,
-    "scrapedAt": "2026-12-17T09:19:31.097Z",
+    "scrapedAt": "2026-12-18T09:12:33.559Z",
     "scraper": "CarolineOfBrunswickScraper"
   },
   {
@@ -635,7 +563,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/rhiannon-the-fleetwood-mac-show/?eid=20637",
     "dateUnix": 1798329600000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -644,7 +572,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/james-lavelle-unkle-mowax/?eid=20889",
     "dateUnix": 1798502400000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -653,7 +581,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/comic-boom/?eid=18639",
     "dateUnix": 1798588800000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -662,7 +590,7 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/it-is-still-1985-nye-special/",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:24.160Z",
+    "scrapedAt": "2026-12-18T09:12:27.517Z",
     "scraper": "GreenDoorScraper"
   },
   {
@@ -671,7 +599,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/quarters-nye",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:25.695Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -680,7 +608,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/new-years-eve-2026-training-for-27/",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:27.388Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -689,7 +617,7 @@
     "venue": "Cowley Club",
     "link": "https://cowley.club/events/new-years-eve-2026",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:29.770Z",
+    "scrapedAt": "2026-12-18T09:12:31.970Z",
     "scraper": "CowleyClubScraper"
   },
   {
@@ -698,7 +626,7 @@
     "venue": "Cowley Club",
     "link": "https://cowley.club/events/new-years-eve-2026",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:29.770Z",
+    "scrapedAt": "2026-12-18T09:12:31.970Z",
     "scraper": "CowleyClubScraper"
   },
   {
@@ -707,7 +635,7 @@
     "venue": "Caroline of Brunswick",
     "link": "https://carolineofbrunswick.co.uk/events/tbc-844-841-538-700-183-855-162-597-544-714-358-851-566-501-558-929-885-776-492-865/",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:31.097Z",
+    "scrapedAt": "2026-12-18T09:12:33.559Z",
     "scraper": "CarolineOfBrunswickScraper"
   },
   {
@@ -716,7 +644,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/club/ApocalypseNEWYEARSEVE26",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -725,7 +653,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/disco-kidz-new-years-eve-special/?eid=21381",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -734,7 +662,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21031",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -743,7 +671,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/spellbound/?eid=20112",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -752,7 +680,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/boogie-wonderland-70s-disco-nye-party/?eid=21032",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -761,7 +689,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/dec-31-nye-special-take-out-the-trash",
     "dateUnix": 1798675200000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.431Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -770,7 +698,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/iflippingluvnyes/",
     "dateUnix": 1798745400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -779,7 +707,7 @@
     "venue": "Fortune of War",
     "link": "https://www.fortuneofwar.pub/events-2/https/wwweventbritecouk/e/nye-at-the-fortune-of-war-tickets-1972609477047-a6ekp",
     "dateUnix": 1798747200707,
-    "scrapedAt": "2026-12-17T09:19:38.465Z",
+    "scrapedAt": "2026-12-18T09:12:40.263Z",
     "scraper": "FortuneOfWarScraper"
   },
   {
@@ -788,7 +716,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/the-mountain-firework-company/",
     "dateUnix": 1798848000000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -797,7 +725,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21107",
     "dateUnix": 1798848000000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -806,7 +734,7 @@
     "venue": "Fortune of War",
     "link": "https://www.fortuneofwar.pub/events-2/2023/4/1/ben-gc-pnse3-3s7ba-9sfpg-j9ax6-tr75p-csgmh-l9hb8-dpdxx-6kt6f-2x44m-wn2cj-8rcab-7r3rx-gbs4y-bmrb6",
     "dateUnix": 1798923600080,
-    "scrapedAt": "2026-12-17T09:19:38.465Z",
+    "scrapedAt": "2026-12-18T09:12:40.263Z",
     "scraper": "FortuneOfWarScraper"
   },
   {
@@ -815,7 +743,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/james-phelan-the-man-who-was-magic/?eid=20210",
     "dateUnix": 1799020800000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -824,7 +752,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/james-phelan-the-man-who-was-magic/?eid=20211",
     "dateUnix": 1799107200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -833,7 +761,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/james-phelan-the-man-who-was-magic/?eid=20212",
     "dateUnix": 1799193600000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -842,7 +770,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/li-jin-hao-pravanya-pillay-wip/?eid=21589",
     "dateUnix": 1799280000000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -851,7 +779,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/james-phelan-the-man-who-was-magic/?eid=20213",
     "dateUnix": 1799280000000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -860,7 +788,7 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/i-fing-h8-clubbing/",
     "dateUnix": 1799366400000,
-    "scrapedAt": "2026-12-17T09:19:24.160Z",
+    "scrapedAt": "2026-12-18T09:12:27.517Z",
     "scraper": "GreenDoorScraper"
   },
   {
@@ -869,7 +797,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21802",
     "dateUnix": 1799366400000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -878,7 +806,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21803",
     "dateUnix": 1799366400000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -887,7 +815,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21835",
     "dateUnix": 1799366400000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -896,7 +824,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/huh-milkshake-boys-album-launch-party/?eid=21681",
     "dateUnix": 1799366400000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -905,7 +833,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21076",
     "dateUnix": 1799366400000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -914,7 +842,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/jan-8-dialatedinc",
     "dateUnix": 1799366400000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.431Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -923,7 +851,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/pigeon",
     "dateUnix": 1799434800000,
-    "scrapedAt": "2026-12-17T09:19:23.131Z",
+    "scrapedAt": "2026-12-18T09:12:26.853Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -932,7 +860,7 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/it-is-still-1985/",
     "dateUnix": 1799452800000,
-    "scrapedAt": "2026-12-17T09:19:24.160Z",
+    "scrapedAt": "2026-12-18T09:12:27.517Z",
     "scraper": "GreenDoorScraper"
   },
   {
@@ -941,7 +869,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/david-bowies-birthday-party-a-daytime-disco-for-the-dame/?eid=21881",
     "dateUnix": 1799452800000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -950,7 +878,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=20945",
     "dateUnix": 1799452800000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -959,7 +887,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/jgrrey/",
     "dateUnix": 1799868600000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -968,7 +896,7 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/your-place-or-mine-1-thimble-sorrel/",
     "dateUnix": 1799884800000,
-    "scrapedAt": "2026-12-17T09:19:24.161Z",
+    "scrapedAt": "2026-12-18T09:12:27.517Z",
     "scraper": "GreenDoorScraper"
   },
   {
@@ -977,7 +905,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/robert-stillman-sean-carpio-anders-holst-fka-bog-bodies-marcus-hamblett/",
     "dateUnix": 1799884800000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -986,7 +914,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-harvest-moon-sessions/?eid=21960",
     "dateUnix": 1799884800000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -995,7 +923,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/ovven/",
     "dateUnix": 1799956800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1004,7 +932,7 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/party-4-u/",
     "dateUnix": 1799971200000,
-    "scrapedAt": "2026-12-17T09:19:24.161Z",
+    "scrapedAt": "2026-12-18T09:12:27.517Z",
     "scraper": "GreenDoorScraper"
   },
   {
@@ -1013,7 +941,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/free-the-jungle-w-benny-page-doktor",
     "dateUnix": 1799971200000,
-    "scrapedAt": "2026-12-17T09:19:25.696Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1022,7 +950,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21804",
     "dateUnix": 1799971200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1031,7 +959,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21805",
     "dateUnix": 1799971200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1040,7 +968,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21836",
     "dateUnix": 1799971200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1049,7 +977,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/myndstate-deep-breath/?eid=20235",
     "dateUnix": 1799971200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1058,7 +986,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=20949",
     "dateUnix": 1799971200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1067,7 +995,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/hh-ugly-ozo-highdrive-divorce-attorney-snm/",
     "dateUnix": 1800041400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1076,7 +1004,7 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/it-is-still-1985-4/",
     "dateUnix": 1800057600000,
-    "scrapedAt": "2026-12-17T09:19:24.161Z",
+    "scrapedAt": "2026-12-18T09:12:27.517Z",
     "scraper": "GreenDoorScraper"
   },
   {
@@ -1085,7 +1013,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lovers-ii-friends-90s-00s-day-party/?eid=21522",
     "dateUnix": 1800057600000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1094,7 +1022,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21108",
     "dateUnix": 1800057600000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1103,7 +1031,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/spellbound/?eid=21898",
     "dateUnix": 1800057600000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1112,7 +1040,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/cowboy-hunters/",
     "dateUnix": 1800129600000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1121,7 +1049,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-new-comedy-award-in-association-with-comic-boom-and-victoria-nangle/?eid=20795",
     "dateUnix": 1800144000000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1130,7 +1058,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-new-comedy-award-in-association-with-comic-boom-and-victoria-nangle/?eid=20796",
     "dateUnix": 1800144000000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1139,7 +1067,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/b-scene-issue-8-release-show/",
     "dateUnix": 1800387000000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1148,7 +1076,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/the-dolly-parton-and-kenny-rogers-experience-dollys-birthday-celebration",
     "dateUnix": 1800387000000,
-    "scrapedAt": "2026-12-17T09:19:23.132Z",
+    "scrapedAt": "2026-12-18T09:12:26.853Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -1157,7 +1085,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lee-peart-esther-manito-wip/?eid=21852",
     "dateUnix": 1800403200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1166,7 +1094,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/solve-along-a-murder-she-wrote/?eid=21920",
     "dateUnix": 1800403200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1175,7 +1103,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/chaps-straps-queer-line-dancing/?eid=21901",
     "dateUnix": 1800489600000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1184,7 +1112,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/sam-eley-is-basil-crumbwick-soul-sewage/?eid=21067",
     "dateUnix": 1800489600000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1193,7 +1121,7 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/thats-fing-rubbish/",
     "dateUnix": 1800576000000,
-    "scrapedAt": "2026-12-17T09:19:24.161Z",
+    "scrapedAt": "2026-12-18T09:12:27.517Z",
     "scraper": "GreenDoorScraper"
   },
   {
@@ -1202,7 +1130,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21806",
     "dateUnix": 1800576000000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1211,7 +1139,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21807",
     "dateUnix": 1800576000000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1220,7 +1148,16 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21837",
     "dateUnix": 1800576000000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
+    "scraper": "KomediaScraper"
+  },
+  {
+    "title": "Let the Sun Shine",
+    "date": "Fri 22 Jan 2027",
+    "venue": "Komedia",
+    "link": "https://www.komedia.co.uk/shows/let-the-sun-shine/?eid=22071",
+    "dateUnix": 1800576000000,
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1229,7 +1166,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21078",
     "dateUnix": 1800576000000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1238,7 +1175,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/absuma/",
     "dateUnix": 1800646200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1247,7 +1184,7 @@
     "venue": "Green Door Store",
     "link": "https://thegreendoorstore.co.uk/events/it-is-still-1985-3/",
     "dateUnix": 1800662400000,
-    "scrapedAt": "2026-12-17T09:19:24.161Z",
+    "scrapedAt": "2026-12-18T09:12:27.518Z",
     "scraper": "GreenDoorScraper"
   },
   {
@@ -1256,7 +1193,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/groundwork-004-smokey-bubblin-b",
     "dateUnix": 1800662400000,
-    "scrapedAt": "2026-12-17T09:19:25.696Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1265,7 +1202,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21109",
     "dateUnix": 1800662400000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1274,7 +1211,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/jan-23-oral-habit",
     "dateUnix": 1800662400000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.431Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -1283,7 +1220,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/sugar-free-birthday-other-half-tummyache-more/",
     "dateUnix": 1800727200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1292,7 +1229,7 @@
     "venue": "Brighton Dome",
     "link": "https://brightondome.org/whats-on/Lgq-harmonium-with-brighton-festival-chorus/",
     "dateUnix": 1800730800000,
-    "scrapedAt": "2026-12-17T09:19:28.642Z",
+    "scrapedAt": "2026-12-18T09:12:32.041Z",
     "scraper": "BrightonDomeScraper"
   },
   {
@@ -1301,7 +1238,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/sundae-club/?eid=20582",
     "dateUnix": 1800748800000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1310,7 +1247,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-new-comedy-award-in-association-with-comic-boom-and-victoria-nangle/?eid=20797",
     "dateUnix": 1800748800000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1319,7 +1256,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/rob-newman-21st-century-survival-guide/?eid=20035",
     "dateUnix": 1800748800000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1328,7 +1265,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/clericbeast-support/",
     "dateUnix": 1800817200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1337,7 +1274,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/james-phelan-the-man-who-was-magic/?eid=20214",
     "dateUnix": 1800835200000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1346,7 +1283,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/the-mehfil-space-presents-sheherazaad/",
     "dateUnix": 1800921600000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -1355,7 +1292,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/helen-bauer-thor-stenhaug-wip/?eid=21591",
     "dateUnix": 1800921600000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1364,7 +1301,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/james-phelan-the-man-who-was-magic/?eid=20215",
     "dateUnix": 1800921600000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.373Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1373,7 +1310,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/hanne-de-backers-gabbro-in-gabbro-documentary-screening-live-performance/",
     "dateUnix": 1801008000000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -1382,7 +1319,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/sam-nicoresti-priya-hall-wip/?eid=21609",
     "dateUnix": 1801008000000,
-    "scrapedAt": "2026-12-17T09:19:37.501Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1391,7 +1328,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/james-phelan-the-man-who-was-magic/?eid=20216",
     "dateUnix": 1801008000000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1400,7 +1337,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/hh-the-dsm-iv-not-richard-her-madjesty-sounds-mint-blitzer/",
     "dateUnix": 1801078200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1409,8 +1346,17 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/fujiya-miyagi",
     "dateUnix": 1801078200000,
-    "scrapedAt": "2026-12-17T09:19:23.132Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
+  },
+  {
+    "title": "TV Priest",
+    "date": "Thu, 28 Jan 2027",
+    "venue": "Green Door Store",
+    "link": "https://thegreendoorstore.co.uk/events/tv-priest/",
+    "dateUnix": 1801094400000,
+    "scrapedAt": "2026-12-18T09:12:27.518Z",
+    "scraper": "GreenDoorScraper"
   },
   {
     "title": "The Vernon Spring ‘A Seasonal Spring’ – A Plane Over Woods Special",
@@ -1418,7 +1364,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/the-vernon-spring-a-seasonal-spring-a-plane-over-woods-special/",
     "dateUnix": 1801094400000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -1427,7 +1373,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/luke-wright-yes/?eid=20918",
     "dateUnix": 1801094400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1436,7 +1382,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/james-phelan-the-man-who-was-magic/?eid=20217",
     "dateUnix": 1801094400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1445,7 +1391,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/keywest-3/",
     "dateUnix": 1801164600000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1454,7 +1400,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/the-antarctic-monkeys",
     "dateUnix": 1801180800000,
-    "scrapedAt": "2026-12-17T09:19:25.696Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1463,7 +1409,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/simula-presents-dance-macabre",
     "dateUnix": 1801180800000,
-    "scrapedAt": "2026-12-17T09:19:25.696Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1472,7 +1418,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21808",
     "dateUnix": 1801180800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1481,7 +1427,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21809",
     "dateUnix": 1801180800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1490,7 +1436,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21838",
     "dateUnix": 1801180800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1499,7 +1445,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/dan-jones-lulu-popplewell-wip/?eid=21786",
     "dateUnix": 1801180800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1508,7 +1454,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21079",
     "dateUnix": 1801180800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1517,7 +1463,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/jan-29-parade",
     "dateUnix": 1801180800000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.431Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -1526,7 +1472,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/hutch",
     "dateUnix": 1801267200000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -1535,7 +1481,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21110",
     "dateUnix": 1801267200000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1544,7 +1490,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/jan-30-memorial",
     "dateUnix": 1801267200000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.431Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -1553,7 +1499,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/revolt-presents-winter-rising-ll-mini-all-day-festival/",
     "dateUnix": 1801324800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1562,7 +1508,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/mark-simmons-friends/?eid=20519",
     "dateUnix": 1801353600000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1571,7 +1517,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bring-your-own-baby-comedy-brighton/?eid=21906",
     "dateUnix": 1801526400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1580,7 +1526,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/AerialSalad",
     "dateUnix": 1801612800000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -1589,7 +1535,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/joe-blacks-kleines-kabarett/?eid=21572",
     "dateUnix": 1801612800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1598,7 +1544,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/sasha-nezlobin/?eid=21690",
     "dateUnix": 1801699200000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1607,7 +1553,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lost-voice-guy-the-cerebral-palsy-puppet/?eid=21016",
     "dateUnix": 1801699200000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1616,7 +1562,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/feb-4-karate-boogaloo",
     "dateUnix": 1801699200000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.431Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -1625,7 +1571,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/gilles-peterson",
     "dateUnix": 1801785600000,
-    "scrapedAt": "2026-12-17T09:19:25.696Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1634,7 +1580,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/20-years-of-symmetry-w-break",
     "dateUnix": 1801785600000,
-    "scrapedAt": "2026-12-17T09:19:25.696Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1643,7 +1589,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21080",
     "dateUnix": 1801785600000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1652,7 +1598,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/dot-events-presents-joshwa-di-chiara-brothers-jansons",
     "dateUnix": 1801872000000,
-    "scrapedAt": "2026-12-17T09:19:25.696Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1661,7 +1607,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/lwe-quarters-presents-touch-of-funk",
     "dateUnix": 1801872000000,
-    "scrapedAt": "2026-12-17T09:19:25.697Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1670,7 +1616,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/the-mehfil-space-club-night-tashkezar-and-dj-ziazub/",
     "dateUnix": 1801872000000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -1679,7 +1625,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/bonobo/",
     "dateUnix": 1801872000000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.236Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -1688,7 +1634,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/mdb",
     "dateUnix": 1801872000000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -1697,7 +1643,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/jill-edwards-comedy-workshops-at-komedia-brighton/?eid=19331",
     "dateUnix": 1801872000000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1706,7 +1652,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/jim-moray-plus-support/?eid=19416",
     "dateUnix": 1801872000000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1715,7 +1661,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21111",
     "dateUnix": 1801872000000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1724,7 +1670,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/feb-6-party-together-be-free-6",
     "dateUnix": 1801872000000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.431Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -1733,7 +1679,7 @@
     "venue": "Folklore Rooms",
     "link": "https://wegottickets.com/event/709997",
     "dateUnix": 1801942200000,
-    "scrapedAt": "2026-12-17T09:19:25.035Z",
+    "scrapedAt": "2026-12-18T09:12:28.334Z",
     "scraper": "FolkloreRoomsScraper"
   },
   {
@@ -1742,7 +1688,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/record-fair/?eid=21257",
     "dateUnix": 1801958400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1751,7 +1697,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/tinky-winky-my-story/?eid=21397",
     "dateUnix": 1801958400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1760,7 +1706,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/down-the-hatch/?eid=21348",
     "dateUnix": 1801958400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1769,7 +1715,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/feb-7-connolley-hayes",
     "dateUnix": 1801958400000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -1778,7 +1724,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/prince-daddy-the-hyenna-gaffa-tape-sandy-jetski/",
     "dateUnix": 1802026800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1787,7 +1733,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/she-wants-revenge",
     "dateUnix": 1802028600000,
-    "scrapedAt": "2026-12-17T09:19:23.132Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -1796,7 +1742,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/champion-trees/",
     "dateUnix": 1802113200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1805,7 +1751,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/john-luke-roberts-what-i-talk-about-when-i-run-about-talking/?eid=21484",
     "dateUnix": 1802131200000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1814,7 +1760,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-new-comedy-award-in-association-with-comic-boom-and-victoria-nangle/?eid=20794",
     "dateUnix": 1802217600000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1823,7 +1769,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/big-mad-andys-peep-show-quiz/?eid=22059",
     "dateUnix": 1802217600000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1832,7 +1778,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/a-night-of-comedy-in-aid-of-smart-medical-aid-ukraine/?eid=21728",
     "dateUnix": 1802304000000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1841,7 +1787,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/joel-paterson/?eid=21507",
     "dateUnix": 1802304000000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1850,7 +1796,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/the-godfathers/",
     "dateUnix": 1802376000000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1859,7 +1805,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/patrick-topping-2",
     "dateUnix": 1802390400000,
-    "scrapedAt": "2026-12-17T09:19:25.697Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1868,7 +1814,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/free-the-drums-w-sasasas",
     "dateUnix": 1802390400000,
-    "scrapedAt": "2026-12-17T09:19:25.697Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1877,7 +1823,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21810",
     "dateUnix": 1802390400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1886,7 +1832,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21811",
     "dateUnix": 1802390400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1895,7 +1841,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21839",
     "dateUnix": 1802390400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1904,7 +1850,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/all-aboard-an-evening-with-pearl-dean-and-very-special-guests/?eid=21893",
     "dateUnix": 1802390400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1913,7 +1859,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21081",
     "dateUnix": 1802390400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1922,7 +1868,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/feb-12-dargz-w-mc-nory-nyc",
     "dateUnix": 1802390400000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -1931,7 +1877,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/our-man-in-the-field/",
     "dateUnix": 1802458800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1940,7 +1886,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/noah-gundersen",
     "dateUnix": 1802476800000,
-    "scrapedAt": "2026-12-17T09:19:25.697Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -1949,7 +1895,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/comedy-club-4-kids/?eid=21732",
     "dateUnix": 1802476800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1958,7 +1904,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/amelia-coburn-support/?eid=20110",
     "dateUnix": 1802476800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1967,7 +1913,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21112",
     "dateUnix": 1802476800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -1976,7 +1922,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/feb-13-the-virgin-vinyls",
     "dateUnix": 1802476800000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -1985,7 +1931,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/jamie-lenman/",
     "dateUnix": 1802547000000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -1994,7 +1940,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/lost-communications-underwater",
     "dateUnix": 1802547000076,
-    "scrapedAt": "2026-12-17T09:19:33.668Z",
+    "scrapedAt": "2026-12-18T09:12:37.123Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -2003,7 +1949,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/HaydenThorpe",
     "dateUnix": 1802563200000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -2012,7 +1958,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/deviants-market/?eid=20881",
     "dateUnix": 1802563200000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2021,7 +1967,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/holy-motors/",
     "dateUnix": 1802806200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -2030,7 +1976,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/fatboy-slim",
     "dateUnix": 1802806200076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -2039,7 +1985,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lawrence-dodd-this-cant-be-it/?eid=21889",
     "dateUnix": 1802822400000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2048,7 +1994,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/jessica-ackerley-eli-wallace-quartet/",
     "dateUnix": 1802908800000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -2057,7 +2003,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/shlomos-beatbox-adventure-for-kids/?eid=21716",
     "dateUnix": 1802908800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2066,7 +2012,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/red-richardson-premium-economy-tour/?eid=20505",
     "dateUnix": 1802908800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2075,16 +2021,16 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/feb-18-cordelia-gartside",
     "dateUnix": 1802908800000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
   },
   {
-    "title": "DJ Diffrent",
+    "title": "Diffrent UK Tour",
     "date": "February 19, 2027",
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/dj-diffrent-2027-tour",
     "dateUnix": 1802995200000,
-    "scrapedAt": "2026-12-17T09:19:25.697Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -2093,7 +2039,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21812",
     "dateUnix": 1802995200000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2102,7 +2048,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21813",
     "dateUnix": 1802995200000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2111,7 +2057,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21840",
     "dateUnix": 1802995200000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2120,7 +2066,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/wes-banderson/?eid=20629",
     "dateUnix": 1802995200000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2129,7 +2075,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21082",
     "dateUnix": 1802995200000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2138,7 +2084,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/feb-19-exploring-birdsong",
     "dateUnix": 1802995200000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -2147,7 +2093,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/the-cureheads",
     "dateUnix": 1803063600000,
-    "scrapedAt": "2026-12-17T09:19:23.132Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -2156,7 +2102,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/the-velveteers/",
     "dateUnix": 1803065400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -2165,7 +2111,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/eats-everything-presents-history-of-rave",
     "dateUnix": 1803081600000,
-    "scrapedAt": "2026-12-17T09:19:25.697Z",
+    "scrapedAt": "2026-12-18T09:12:29.526Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -2174,7 +2120,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/iain-lee-imposter-syndrome/?eid=21346",
     "dateUnix": 1803081600000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2183,7 +2129,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21113",
     "dateUnix": 1803081600000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2192,7 +2138,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/spellbound/?eid=21899",
     "dateUnix": 1803081600000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2201,7 +2147,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/hh-youth-sector-arcadia-residential-lifeloose-two-man-lift/",
     "dateUnix": 1803151800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -2210,7 +2156,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/michael-starring-ben/",
     "dateUnix": 1803168000000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.236Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -2219,7 +2165,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/sundae-club/?eid=20583",
     "dateUnix": 1803168000000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2228,7 +2174,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/joan-as-police-woman/?eid=19682",
     "dateUnix": 1803168000000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2237,7 +2183,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/jill-edwards-comedy-workshops-at-komedia-brighton/?eid=19160",
     "dateUnix": 1803340800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2246,7 +2192,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/eric-rushton/?eid=21584",
     "dateUnix": 1803340800000,
-    "scrapedAt": "2026-12-17T09:19:37.502Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2255,7 +2201,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/notes-february27",
     "dateUnix": 1803411000076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -2264,7 +2210,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/hudson-freeman-support/?eid=21206",
     "dateUnix": 1803427200000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2273,7 +2219,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/dom-mcgovern-prize-hog/?eid=21706",
     "dateUnix": 1803427200000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2282,7 +2228,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/the-spook-school/",
     "dateUnix": 1803497400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -2291,7 +2237,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/melting-vinyl-presents-sekinue-special-guests/",
     "dateUnix": 1803513600000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -2300,7 +2246,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/comic-boom/?eid=21068",
     "dateUnix": 1803513600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.374Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2309,16 +2255,16 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/patrick-monahan-im-not-a-terrorist-im-freddie-mercury-to-you/?eid=20477",
     "dateUnix": 1803513600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
-    "title": "Free The Rave w/ Primate & Teddy Killaz",
+    "title": "Free The Rave w/ Primate & Teddy Killerz",
     "date": "February 26, 2027",
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/free-the-rave-w-primate-teddy-killaz",
     "dateUnix": 1803600000000,
-    "scrapedAt": "2026-12-17T09:19:25.697Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -2327,7 +2273,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21814",
     "dateUnix": 1803600000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2336,7 +2282,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21815",
     "dateUnix": 1803600000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2345,7 +2291,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21841",
     "dateUnix": 1803600000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2354,7 +2300,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/sean-collins-good-to-be-here/?eid=21075",
     "dateUnix": 1803600000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2363,7 +2309,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21083",
     "dateUnix": 1803600000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2372,7 +2318,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/garage-nation",
     "dateUnix": 1803686400000,
-    "scrapedAt": "2026-12-17T09:19:25.697Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -2381,7 +2327,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/Tramhaus",
     "dateUnix": 1803686400000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -2390,7 +2336,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bogan-bingo-bottomless-brunch/?eid=21586",
     "dateUnix": 1803686400000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2399,7 +2345,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21114",
     "dateUnix": 1803686400000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2408,7 +2354,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/funny-women-live-in-brighton/?eid=21446",
     "dateUnix": 1803686400000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2417,7 +2363,7 @@
     "venue": "Pipeline",
     "link": "https://wegottickets.com/event/715352",
     "dateUnix": 1803755700000,
-    "scrapedAt": "2026-12-17T09:19:25.817Z",
+    "scrapedAt": "2026-12-18T09:12:29.478Z",
     "scraper": "PipelineScraper"
   },
   {
@@ -2426,7 +2372,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/evim-my-home/?eid=21713",
     "dateUnix": 1803772800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2435,7 +2381,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/evim-my-home/?eid=21714",
     "dateUnix": 1803772800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2444,7 +2390,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/evim-my-home/?eid=21715",
     "dateUnix": 1803772800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2453,7 +2399,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/laura-newman-ark-at-she/?eid=20885",
     "dateUnix": 1803772800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2462,7 +2408,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/ted-hill-110-weird/?eid=20454",
     "dateUnix": 1803772800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2471,7 +2417,7 @@
     "venue": "Folklore Rooms",
     "link": "https://wegottickets.com/event/721653",
     "dateUnix": 1803843000000,
-    "scrapedAt": "2026-12-17T09:19:25.035Z",
+    "scrapedAt": "2026-12-18T09:12:28.334Z",
     "scraper": "FolkloreRoomsScraper"
   },
   {
@@ -2480,7 +2426,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/daniel-martinez-flamenco-company-al-compas-del-querer-flamenco",
     "dateUnix": 1803843000076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -2489,7 +2435,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bring-your-own-baby-comedy-brighton/?eid=21907",
     "dateUnix": 1803945600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2498,7 +2444,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/selina-mosinski-puss-in-boots-a-working-class-fairytale/?eid=21701",
     "dateUnix": 1804032000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2507,7 +2453,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/rochester-knockers/?eid=21631",
     "dateUnix": 1804032000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2516,7 +2462,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/coldplace-the-worlds-leading-tribute-to-coldplay/?eid=20832",
     "dateUnix": 1804118400000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2525,7 +2471,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/alfie-dundas-first-class-panic/?eid=21675",
     "dateUnix": 1804118400000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2534,7 +2480,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/master-peace",
     "dateUnix": 1804188600000,
-    "scrapedAt": "2026-12-17T09:19:23.132Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -2543,7 +2489,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/groundwork-005-rtk-tarantino-captain-wallop",
     "dateUnix": 1804204800000,
-    "scrapedAt": "2026-12-17T09:19:25.697Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -2552,7 +2498,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/lighthouse-family/",
     "dateUnix": 1804204800000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.236Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -2561,7 +2507,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21816",
     "dateUnix": 1804204800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2570,7 +2516,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21817",
     "dateUnix": 1804204800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2579,7 +2525,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21842",
     "dateUnix": 1804204800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2588,7 +2534,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/fiona-allen-white-lies/?eid=21469",
     "dateUnix": 1804204800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2597,7 +2543,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21084",
     "dateUnix": 1804204800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2606,8 +2552,17 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/mar-5-jam-baxter",
     "dateUnix": 1804204800000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
+  },
+  {
+    "title": "Pipeline Presents #1 Kuntessa & Support",
+    "date": "2027-03-05T19:00:00+00:00",
+    "venue": "Pipeline",
+    "link": "https://wegottickets.com/event/728274",
+    "dateUnix": 1804273200000,
+    "scrapedAt": "2026-12-18T09:12:29.478Z",
+    "scraper": "PipelineScraper"
   },
   {
     "title": "Mr Scruff (All Day Long)",
@@ -2615,7 +2570,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/mr-scruff-all-day-long",
     "dateUnix": 1804291200000,
-    "scrapedAt": "2026-12-17T09:19:25.698Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -2624,7 +2579,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/will-young/",
     "dateUnix": 1804291200000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.236Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -2633,7 +2588,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/michael-akadiri-dont-call-me-uncle/?eid=20514",
     "dateUnix": 1804291200000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2642,7 +2597,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21115",
     "dateUnix": 1804291200000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2651,7 +2606,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/mar-6-black-octopus",
     "dateUnix": 1804291200000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -2660,7 +2615,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/arctic-numpties",
     "dateUnix": 1804359600000,
-    "scrapedAt": "2026-12-17T09:19:23.132Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -2669,7 +2624,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/family-stereo/",
     "dateUnix": 1804361400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -2678,7 +2633,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/Viscera",
     "dateUnix": 1804377600000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -2687,7 +2642,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/down-the-hatch/?eid=21349",
     "dateUnix": 1804377600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2696,7 +2651,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/andrew-oneills-history-of-punk/?eid=21611",
     "dateUnix": 1804377600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2705,7 +2660,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/mar-7-luna-marble",
     "dateUnix": 1804377600000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -2714,7 +2669,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/jim-e-brown/?eid=21496",
     "dateUnix": 1804550400000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2723,7 +2678,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/melting-vinyl-presents-ak-patterson-i-have-more-when-i-have-not-tour-special-guests/",
     "dateUnix": 1804636800000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -2732,7 +2687,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/luke-ohara-the-cards-we-are-dealt/?eid=20740",
     "dateUnix": 1804636800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2741,7 +2696,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/solve-along-a-murder-she-wrote/?eid=21921",
     "dateUnix": 1804636800000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2750,7 +2705,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/nouvelle-vague",
     "dateUnix": 1804705200076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -2759,7 +2714,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/lael-neale-special-guests/",
     "dateUnix": 1804708800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -2768,7 +2723,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/keynotes",
     "dateUnix": 1804723200000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -2777,7 +2732,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/adam-flood-life-and-death-of-the-party/?eid=21514",
     "dateUnix": 1804723200000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2786,7 +2741,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/tape-face-20/?eid=20834",
     "dateUnix": 1804723200000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2795,7 +2750,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/frankie-stew-harvey-gunn",
     "dateUnix": 1804793400000,
-    "scrapedAt": "2026-12-17T09:19:23.133Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -2804,7 +2759,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/bjorn-again/",
     "dateUnix": 1804809600000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -2813,7 +2768,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/slowlyslowly",
     "dateUnix": 1804809600000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -2822,7 +2777,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21818",
     "dateUnix": 1804809600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2831,7 +2786,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21819",
     "dateUnix": 1804809600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2840,7 +2795,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21843",
     "dateUnix": 1804809600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2849,7 +2804,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/grace-mulvey-gigantica/?eid=21638",
     "dateUnix": 1804809600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2858,7 +2813,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21085",
     "dateUnix": 1804809600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2867,7 +2822,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/foot-foot/",
     "dateUnix": 1804881600000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -2876,7 +2831,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/saul-williams",
     "dateUnix": 1804896000000,
-    "scrapedAt": "2026-12-17T09:19:25.698Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -2885,7 +2840,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/chopchop/",
     "dateUnix": 1804896000000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -2894,7 +2849,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/boss-drag-brunch/?eid=21737",
     "dateUnix": 1804896000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2903,7 +2858,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/luke-kidgell-live-in-the-uk-and-ireland/?eid=20924",
     "dateUnix": 1804896000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2912,7 +2867,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/luke-kidgell-live-in-the-uk-and-ireland/?eid=20723",
     "dateUnix": 1804896000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2921,7 +2876,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21116",
     "dateUnix": 1804896000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2930,7 +2885,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/swiftogeddon-the-taylor-swift-club-night/?eid=21642",
     "dateUnix": 1804896000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2939,7 +2894,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/the-cases/",
     "dateUnix": 1804966200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -2948,7 +2903,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/shovel-dance-collective-plus-support/?eid=20717",
     "dateUnix": 1804982400000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -2957,7 +2912,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/rosalie-cunningham/",
     "dateUnix": 1805050800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -2966,7 +2921,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/the-wurzles",
     "dateUnix": 1805050800000,
-    "scrapedAt": "2026-12-17T09:19:23.133Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -2975,7 +2930,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/solemn-brigham-of-marlowe/",
     "dateUnix": 1805225400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -2984,7 +2939,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/chinchilla",
     "dateUnix": 1805225400000,
-    "scrapedAt": "2026-12-17T09:19:23.133Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -2993,7 +2948,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/dominik-diamond-sings-the-video-games/?eid=21696",
     "dateUnix": 1805241600000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3002,7 +2957,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/sutej-singh-support/?eid=21634",
     "dateUnix": 1805328000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3011,7 +2966,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bogan-bingo/?eid=21570",
     "dateUnix": 1805328000000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.375Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3020,7 +2975,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/hh-bug-teeth-moon-idle-jonique-half-star/",
     "dateUnix": 1805398200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3029,7 +2984,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/the-lilacs",
     "dateUnix": 1805414400000,
-    "scrapedAt": "2026-12-17T09:19:23.133Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -3038,7 +2993,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/oden-fatzo",
     "dateUnix": 1805414400000,
-    "scrapedAt": "2026-12-17T09:19:25.698Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -3047,7 +3002,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21820",
     "dateUnix": 1805414400000,
-    "scrapedAt": "2026-12-17T09:19:37.503Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3056,7 +3011,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21821",
     "dateUnix": 1805414400000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3065,7 +3020,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21844",
     "dateUnix": 1805414400000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3074,7 +3029,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/john-robertson-excitable-boy/?eid=20712",
     "dateUnix": 1805414400000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3083,7 +3038,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21086",
     "dateUnix": 1805414400000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3092,7 +3047,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/spencer-cullum-erin-rae-hollow-hand/",
     "dateUnix": 1805486400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3101,7 +3056,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/gok-wan",
     "dateUnix": 1805500800000,
-    "scrapedAt": "2026-12-17T09:19:25.698Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -3110,7 +3065,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/pleasure-incorporated/?eid=21036",
     "dateUnix": 1805500800000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3119,7 +3074,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21117",
     "dateUnix": 1805500800000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3128,7 +3083,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/lebanon-hanover",
     "dateUnix": 1805569200000,
-    "scrapedAt": "2026-12-17T09:19:23.133Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -3137,7 +3092,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/david-devant-and-his-spirit-wife-would-be-goods/",
     "dateUnix": 1805571000000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3146,7 +3101,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/sundae-club/?eid=20584",
     "dateUnix": 1805587200000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3155,7 +3110,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/backstage-comedy-confidential-industry-q-a-with-the-lca/?eid=21601",
     "dateUnix": 1805587200000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3164,7 +3119,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/burglar-2/",
     "dateUnix": 1805745600000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3173,7 +3128,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/the-jacksons/",
     "dateUnix": 1805846400000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -3182,7 +3137,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/so-good/",
     "dateUnix": 1805918400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3191,7 +3146,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/thewran",
     "dateUnix": 1805932800000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -3200,7 +3155,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/comic-boom/?eid=21069",
     "dateUnix": 1805932800000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3209,7 +3164,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/craven-faults",
     "dateUnix": 1806003000076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -3218,7 +3173,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/otherlives",
     "dateUnix": 1806019200000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -3227,7 +3182,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21822",
     "dateUnix": 1806019200000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3236,7 +3191,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21823",
     "dateUnix": 1806019200000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3245,7 +3200,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21845",
     "dateUnix": 1806019200000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3254,7 +3209,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/back-in-time-80s-show-with-murdochs-crazy-eyes/?eid=21768",
     "dateUnix": 1806019200000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3263,7 +3218,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21087",
     "dateUnix": 1806019200000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3272,7 +3227,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/six-by-seven/",
     "dateUnix": 1806091200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3281,7 +3236,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21118",
     "dateUnix": 1806105600000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3290,7 +3245,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/funny-women-live-in-brighton/?eid=21447",
     "dateUnix": 1806105600000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3299,8 +3254,17 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/snayx",
     "dateUnix": 1806174000000,
-    "scrapedAt": "2026-12-17T09:19:23.133Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
+  },
+  {
+    "title": "The Roz Bruce Infusion",
+    "date": "2027-03-27T20:00:00+00:00",
+    "venue": "Pipeline",
+    "link": "https://wegottickets.com/event/728113",
+    "dateUnix": 1806177600000,
+    "scrapedAt": "2026-12-18T09:12:29.478Z",
+    "scraper": "PipelineScraper"
   },
   {
     "title": "Erika Ehler & Ozzy Algar WIP",
@@ -3308,7 +3272,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/erika-ehler-ozzy-algar-wip/?eid=21594",
     "dateUnix": 1806192000000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3317,7 +3281,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lawrence-chaney-weight-a-minute/?eid=20253",
     "dateUnix": 1806192000000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3326,7 +3290,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/she-keeps-bees/",
     "dateUnix": 1806345000000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3335,7 +3299,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/leo-middea-full-band",
     "dateUnix": 1806346800000,
-    "scrapedAt": "2026-12-17T09:19:23.133Z",
+    "scrapedAt": "2026-12-18T09:12:26.854Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -3344,7 +3308,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/notes-march27",
     "dateUnix": 1806431400076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -3353,7 +3317,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/rosalie-minnitt-clementine-2/?eid=21599",
     "dateUnix": 1806451200000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3362,7 +3326,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/freddie-meredith-need-a-light/?eid=21419",
     "dateUnix": 1806451200000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3371,7 +3335,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/moses-boyd",
     "dateUnix": 1806521400000,
-    "scrapedAt": "2026-12-17T09:19:23.133Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -3380,8 +3344,17 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/boast-in-show/?eid=21775",
     "dateUnix": 1806537600000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
+  },
+  {
+    "title": "Serum + Circadian",
+    "date": "April 2, 2027",
+    "venue": "Quarters",
+    "link": "https://quartersbrighton.co.uk/whatson/serum-circadian",
+    "dateUnix": 1806624000000,
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
+    "scraper": "QuartersScraper"
   },
   {
     "title": "Story Magic",
@@ -3389,7 +3362,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21824",
     "dateUnix": 1806624000000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3398,7 +3371,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21825",
     "dateUnix": 1806624000000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3407,7 +3380,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21846",
     "dateUnix": 1806624000000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3416,7 +3389,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21088",
     "dateUnix": 1806624000000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3425,7 +3398,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/nov-7-werkha",
     "dateUnix": 1806624000000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -3434,7 +3407,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/the-big-indie-fest-2",
     "dateUnix": 1806688800000,
-    "scrapedAt": "2026-12-17T09:19:23.133Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -3443,7 +3416,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/kemah-bob-love-child/?eid=20344",
     "dateUnix": 1806710400000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3452,7 +3425,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21119",
     "dateUnix": 1806710400000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3461,7 +3434,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/zeke-us-stay-sick-19th-anniversary-show/",
     "dateUnix": 1806771600000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3470,7 +3443,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/record-fair/?eid=21258",
     "dateUnix": 1806796800000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3479,7 +3452,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/down-the-hatch/?eid=21350",
     "dateUnix": 1806796800000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3488,7 +3461,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/felicity-ward-i-wish-i-could-come-out-of-my-shell/?eid=21939",
     "dateUnix": 1807056000000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3497,7 +3470,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/carsie-blanton-special-guests/?eid=21489",
     "dateUnix": 1807056000000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3506,7 +3479,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/cactus-lee/",
     "dateUnix": 1807120800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3515,7 +3488,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/primaqueen",
     "dateUnix": 1807138800000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -3524,7 +3497,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/james-blunt/",
     "dateUnix": 1807142400000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -3533,7 +3506,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/gearoid-farrelly-no-pressure/?eid=21672",
     "dateUnix": 1807142400000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3542,7 +3515,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/andrew-white-what-a-life/?eid=21722",
     "dateUnix": 1807142400000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3551,7 +3524,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/ripmagic",
     "dateUnix": 1807225200000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -3560,7 +3533,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21826",
     "dateUnix": 1807228800000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3569,7 +3542,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21827",
     "dateUnix": 1807228800000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3578,7 +3551,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21847",
     "dateUnix": 1807228800000,
-    "scrapedAt": "2026-12-17T09:19:37.504Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3587,7 +3560,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21089",
     "dateUnix": 1807228800000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3596,7 +3569,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/the-rumpled",
     "dateUnix": 1807293600076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -3605,7 +3578,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/rock-day-party",
     "dateUnix": 1807315200000,
-    "scrapedAt": "2026-12-17T09:19:25.698Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -3614,7 +3587,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/christian-dart-gumshoe/?eid=21660",
     "dateUnix": 1807315200000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3623,7 +3596,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21120",
     "dateUnix": 1807315200000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3632,7 +3605,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/sparks-fan-convention/",
     "dateUnix": 1807362000000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3641,7 +3614,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/kenno-live",
     "dateUnix": 1807380000000,
-    "scrapedAt": "2026-12-17T09:19:23.134Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -3650,7 +3623,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/tom-lawrinson-speak-of-the-devil/?eid=21389",
     "dateUnix": 1807401600000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3659,7 +3632,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/clare-summerskill-and-the-lesbian-goat-party/?eid=21648",
     "dateUnix": 1807401600000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3668,7 +3641,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/michael-mcgovern-2/",
     "dateUnix": 1807466400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3677,7 +3650,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bring-your-own-baby-comedy-brighton/?eid=21908",
     "dateUnix": 1807574400000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3686,7 +3659,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21828",
     "dateUnix": 1807833600000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3695,7 +3668,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21829",
     "dateUnix": 1807833600000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3704,7 +3677,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21848",
     "dateUnix": 1807833600000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3713,7 +3686,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/dane-buckley-darling/?eid=21903",
     "dateUnix": 1807833600000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3722,7 +3695,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21090",
     "dateUnix": 1807833600000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.376Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3731,7 +3704,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/halina-rice",
     "dateUnix": 1807898400076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -3740,7 +3713,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/noasis",
     "dateUnix": 1807902000000,
-    "scrapedAt": "2026-12-17T09:19:23.134Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -3749,7 +3722,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/MartinStephensonTheDaintees",
     "dateUnix": 1807916400000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -3758,7 +3731,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/carl-cox",
     "dateUnix": 1807920000000,
-    "scrapedAt": "2026-12-17T09:19:25.698Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -3767,7 +3740,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/diz-undone-love-rage-tour/",
     "dateUnix": 1807920000000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -3776,7 +3749,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/queen-of-the-night/",
     "dateUnix": 1807920000000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -3785,7 +3758,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lovers-ii-friends-90s-00s-day-party/?eid=21523",
     "dateUnix": 1807920000000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3794,7 +3767,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21121",
     "dateUnix": 1807920000000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3803,7 +3776,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/homegrown-festival-2027/",
     "dateUnix": 1807968600000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3812,7 +3785,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/apr-18-ryley-walker",
     "dateUnix": 1808006400000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -3821,7 +3794,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/bureau-de-change/",
     "dateUnix": 1808161200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3830,7 +3803,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/lust-for-youth/",
     "dateUnix": 1808244000000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3839,7 +3812,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/notes-april27",
     "dateUnix": 1808245800076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -3848,7 +3821,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lo-fidelity-allstars-special-guests/?eid=21935",
     "dateUnix": 1808265600000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3857,7 +3830,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/fomies/",
     "dateUnix": 1808332200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -3866,7 +3839,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/the-vernon-spring-air-balouzian-a-seasonal-spring-cracked-special/",
     "dateUnix": 1808352000000,
-    "scrapedAt": "2026-12-17T09:19:27.389Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -3875,7 +3848,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/monica-hsueh-how-to-be-a-strong-woman-in-one-hour/?eid=21521",
     "dateUnix": 1808352000000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3884,7 +3857,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21830",
     "dateUnix": 1808438400000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3893,7 +3866,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21831",
     "dateUnix": 1808438400000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3902,7 +3875,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21849",
     "dateUnix": 1808438400000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3911,7 +3884,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/undercover-hippy/?eid=21887",
     "dateUnix": 1808438400000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3920,7 +3893,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21091",
     "dateUnix": 1808438400000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3929,8 +3902,17 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/apr-23-projector",
     "dateUnix": 1808438400000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
+  },
+  {
+    "title": "Porcelain Doll",
+    "date": "2027-04-23T20:00:00+01:00",
+    "venue": "Pipeline",
+    "link": "https://wegottickets.com/event/728129",
+    "dateUnix": 1808506800000,
+    "scrapedAt": "2026-12-18T09:12:29.478Z",
+    "scraper": "PipelineScraper"
   },
   {
     "title": "Dave Formula & Noko",
@@ -3938,7 +3920,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/dave-formula-noko",
     "dateUnix": 1808524800000,
-    "scrapedAt": "2026-12-17T09:19:25.698Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -3947,7 +3929,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/eyeless-20-celebration/",
     "dateUnix": 1808524800000,
-    "scrapedAt": "2026-12-17T09:19:27.390Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -3956,7 +3938,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bogan-bingo-bottomless-brunch/?eid=21571",
     "dateUnix": 1808524800000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3965,7 +3947,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21122",
     "dateUnix": 1808524800000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3974,7 +3956,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/funny-women-live-in-brighton/?eid=21452",
     "dateUnix": 1808524800000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3983,7 +3965,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/chris-stapleton-uk-the-ultimate-tribute-show-support/?eid=21708",
     "dateUnix": 1808611200000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -3992,7 +3974,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-magic-mod/?eid=20735",
     "dateUnix": 1808611200000,
-    "scrapedAt": "2026-12-17T09:19:37.505Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4001,7 +3983,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/salvador-sobral",
     "dateUnix": 1808672400076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -4010,7 +3992,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/comic-boom/?eid=21070",
     "dateUnix": 1808956800000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4019,7 +4001,7 @@
     "venue": "Folklore Rooms",
     "link": "https://wegottickets.com/event/719889",
     "dateUnix": 1809023400000,
-    "scrapedAt": "2026-12-17T09:19:25.035Z",
+    "scrapedAt": "2026-12-18T09:12:28.334Z",
     "scraper": "FolkloreRoomsScraper"
   },
   {
@@ -4028,7 +4010,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/brian-jonestown-massacre",
     "dateUnix": 1809027000000,
-    "scrapedAt": "2026-12-17T09:19:23.134Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -4037,7 +4019,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21832",
     "dateUnix": 1809043200000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4046,7 +4028,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic/?eid=21833",
     "dateUnix": 1809043200000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4055,7 +4037,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/story-magic-baby-sessions/?eid=21850",
     "dateUnix": 1809043200000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4064,7 +4046,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/biscuit-of-destiny/?eid=21606",
     "dateUnix": 1809043200000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4073,7 +4055,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21092",
     "dateUnix": 1809043200000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4082,7 +4064,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/a-tribute-to-amy",
     "dateUnix": 1809111600000,
-    "scrapedAt": "2026-12-17T09:19:23.134Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -4091,7 +4073,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/Foxymop",
     "dateUnix": 1809126000000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -4100,7 +4082,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21123",
     "dateUnix": 1809129600000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4109,7 +4091,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-brighton-moon-hop/?eid=21664",
     "dateUnix": 1809129600000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4118,7 +4100,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/beatles-complete",
     "dateUnix": 1809198000000,
-    "scrapedAt": "2026-12-17T09:19:23.134Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -4127,7 +4109,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/jill-edwards-comedy-workshops-at-komedia-brighton/?eid=20126",
     "dateUnix": 1809216000000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4136,7 +4118,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lee-peart-its-not-you-its-lee/?eid=21411",
     "dateUnix": 1809216000000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4145,7 +4127,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/the-miki-berenyi-trio/",
     "dateUnix": 1809280800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -4154,7 +4136,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/jim-white-ben-de-la-cour/?eid=20913",
     "dateUnix": 1809388800000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4163,7 +4145,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/new-act-night/?eid=22056",
     "dateUnix": 1809388800000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4172,7 +4154,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/red-snapper",
     "dateUnix": 1809475200000,
-    "scrapedAt": "2026-12-17T09:19:25.698Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -4181,7 +4163,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/joshua-burnside-special-guests/?eid=20900",
     "dateUnix": 1809475200000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4190,7 +4172,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-songs-of-nick-drake-2/?eid=21657",
     "dateUnix": 1809561600000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4199,7 +4181,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/death-of-guitar-pop-uzghy",
     "dateUnix": 1809648000000,
-    "scrapedAt": "2026-12-17T09:19:25.699Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -4208,7 +4190,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/five-years-of-c-side-w-turno",
     "dateUnix": 1809648000000,
-    "scrapedAt": "2026-12-17T09:19:25.699Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -4217,7 +4199,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/pear/?eid=21774",
     "dateUnix": 1809648000000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4226,7 +4208,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21093",
     "dateUnix": 1809648000000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4235,7 +4217,7 @@
     "venue": "Dust",
     "link": "https://dustvenue.com/live/cockneyrejects",
     "dateUnix": 1809730800000,
-    "scrapedAt": "2026-12-17T09:19:32.368Z",
+    "scrapedAt": "2026-12-18T09:12:34.824Z",
     "scraper": "DustScraper"
   },
   {
@@ -4244,7 +4226,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/comedy-club-4-kids/?eid=21733",
     "dateUnix": 1809734400000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4253,8 +4235,17 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21124",
     "dateUnix": 1809734400000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
+  },
+  {
+    "title": "The Metatrons",
+    "date": "2027-05-08T20:00:00+01:00",
+    "venue": "Pipeline",
+    "link": "https://wegottickets.com/event/728130",
+    "dateUnix": 1809802800000,
+    "scrapedAt": "2026-12-18T09:12:29.478Z",
+    "scraper": "PipelineScraper"
   },
   {
     "title": "Craig David",
@@ -4262,7 +4253,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/craig-david/",
     "dateUnix": 1809820800000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -4271,7 +4262,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/jake-donaldson-thats-where-i-want-to-be-wip/?eid=21771",
     "dateUnix": 1809820800000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4280,7 +4271,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/mum-jokes/?eid=22041",
     "dateUnix": 1809820800000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4289,7 +4280,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/cherryholt/",
     "dateUnix": 1809887400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -4298,7 +4289,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/erasure/",
     "dateUnix": 1809993600000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -4307,7 +4298,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/roots-soul/",
     "dateUnix": 1810166400000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -4316,7 +4307,16 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21125",
     "dateUnix": 1810339200000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
+    "scraper": "KomediaScraper"
+  },
+  {
+    "title": "JA, HA Comedy",
+    "date": "Sun 16 May 2027",
+    "venue": "Komedia",
+    "link": "https://www.komedia.co.uk/shows/ja-ha-comedy/?eid=22066",
+    "dateUnix": 1810425600000,
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4325,7 +4325,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/abigail-lappell/?eid=21614",
     "dateUnix": 1810598400000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4334,7 +4334,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/shane-daniel-byrne-baby-this-time/?eid=21404",
     "dateUnix": 1810684800000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4343,7 +4343,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/tom-glover-did-you-see-that-reel-i-sent-you/?eid=21073",
     "dateUnix": 1810684800000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4352,7 +4352,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/mum-jokes/?eid=22050",
     "dateUnix": 1810771200000,
-    "scrapedAt": "2026-12-17T09:19:37.506Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4361,7 +4361,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/buzzcocks",
     "dateUnix": 1810841400000,
-    "scrapedAt": "2026-12-17T09:19:23.134Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -4370,7 +4370,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21094",
     "dateUnix": 1810857600000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4379,7 +4379,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/oakwood-kerosene-heights/",
     "dateUnix": 1810924200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -4388,7 +4388,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21126",
     "dateUnix": 1810944000000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4397,7 +4397,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/isabelle-glinn-on-ice/?eid=21699",
     "dateUnix": 1811030400000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4406,7 +4406,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/laugh-to-the-death-grand-final/?eid=21710",
     "dateUnix": 1811030400000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4415,7 +4415,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/boast-in-show/?eid=21776",
     "dateUnix": 1811203200000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4424,7 +4424,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/jeffrey-martin-2/",
     "dateUnix": 1811269800000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -4433,7 +4433,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/johnny-hates-jazz/?eid=21517",
     "dateUnix": 1811289600000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4442,7 +4442,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/joyeria-support/",
     "dateUnix": 1811356200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -4451,7 +4451,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21095",
     "dateUnix": 1811462400000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4460,7 +4460,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/glamazon-prime/?eid=21860",
     "dateUnix": 1811462400000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4469,7 +4469,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/love-forever-changes-60th-anniversary-tour",
     "dateUnix": 1811530800000,
-    "scrapedAt": "2026-12-17T09:19:23.134Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -4478,7 +4478,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/improbotics-present-artificial-reality/?eid=22002",
     "dateUnix": 1811548800000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4487,7 +4487,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21127",
     "dateUnix": 1811548800000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4496,7 +4496,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/joe-avati-good-old-days/?eid=20081",
     "dateUnix": 1811635200000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.377Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4505,7 +4505,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/jill-edwards-comedy-workshops-at-komedia-brighton/?eid=19332",
     "dateUnix": 1812153600000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4514,7 +4514,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21128",
     "dateUnix": 1812153600000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4523,8 +4523,17 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/chloe-reynolds-dissonance/?eid=21965",
     "dateUnix": 1812153600000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
+  },
+  {
+    "title": "Glitter Kick",
+    "date": "2027-06-05T20:00:00+01:00",
+    "venue": "Pipeline",
+    "link": "https://wegottickets.com/event/728131",
+    "dateUnix": 1812222000000,
+    "scrapedAt": "2026-12-18T09:12:29.478Z",
+    "scraper": "PipelineScraper"
   },
   {
     "title": "Record Fair",
@@ -4532,7 +4541,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/record-fair/?eid=21259",
     "dateUnix": 1812240000000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4541,7 +4550,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/down-the-hatch/?eid=21351",
     "dateUnix": 1812240000000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4550,7 +4559,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/nathan-cassidy-the-unbearable-tragedy-of-being-happy/?eid=21693",
     "dateUnix": 1812240000000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4559,7 +4568,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bring-your-own-baby-comedy-brighton/?eid=21909",
     "dateUnix": 1812412800000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4568,7 +4577,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/aynsley-lister-band/?eid=21731",
     "dateUnix": 1812585600000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4577,7 +4586,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21096",
     "dateUnix": 1812672000000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4586,7 +4595,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/feel-support/",
     "dateUnix": 1812738600000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -4595,7 +4604,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/boss-drag-brunch/?eid=21742",
     "dateUnix": 1812758400000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4604,7 +4613,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/king-awesome/?eid=20350",
     "dateUnix": 1812758400000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4613,7 +4622,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21129",
     "dateUnix": 1812758400000,
-    "scrapedAt": "2026-12-17T09:19:37.507Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4622,7 +4631,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/an-evening-with-mary-spender/?eid=21969",
     "dateUnix": 1812844800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4631,7 +4640,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21097",
     "dateUnix": 1813276800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4640,7 +4649,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21130",
     "dateUnix": 1813363200000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4649,7 +4658,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/its-a-mystery/?eid=21957",
     "dateUnix": 1813708800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4658,7 +4667,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/michael-akadiri-dont-call-me-uncle/?eid=21718",
     "dateUnix": 1813795200000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4667,7 +4676,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/roger-waters-presents-legacy/",
     "dateUnix": 1813881600000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -4676,7 +4685,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21098",
     "dateUnix": 1813881600000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4685,7 +4694,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21131",
     "dateUnix": 1813968000000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4694,7 +4703,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/funny-women-live-in-brighton/?eid=21456",
     "dateUnix": 1813968000000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4703,7 +4712,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21099",
     "dateUnix": 1814486400000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4712,7 +4721,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21132",
     "dateUnix": 1814572800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4721,7 +4730,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-brighton-moon-hop/?eid=21665",
     "dateUnix": 1814572800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4730,7 +4739,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/down-the-hatch/?eid=21352",
     "dateUnix": 1814659200000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4739,7 +4748,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21100",
     "dateUnix": 1815091200000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4748,7 +4757,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21133",
     "dateUnix": 1815177600000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4757,7 +4766,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/jill-edwards-comedy-workshops-at-komedia-brighton/?eid=19872",
     "dateUnix": 1815523200000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4766,7 +4775,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lindsey-santoro-it-was-like-that-when-i-got-here/?eid=22000",
     "dateUnix": 1815696000000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4775,7 +4784,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21101",
     "dateUnix": 1815696000000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4784,7 +4793,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21134",
     "dateUnix": 1815782400000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4793,7 +4802,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/deviants-market/?eid=20882",
     "dateUnix": 1815868800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4802,7 +4811,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/22-july-2027-summer-the-vernon-spring-the-seasonal-spring-whats-going-on-special/",
     "dateUnix": 1816214400000,
-    "scrapedAt": "2026-12-17T09:19:27.390Z",
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -4811,7 +4820,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-treason-show/?eid=21896",
     "dateUnix": 1816214400000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4820,7 +4829,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21102",
     "dateUnix": 1816300800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4829,7 +4838,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/funny-women-live-in-brighton/?eid=21463",
     "dateUnix": 1816387200000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4838,7 +4847,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21135",
     "dateUnix": 1816387200000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4847,7 +4856,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/comic-boom/?eid=21071",
     "dateUnix": 1816819200000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4856,8 +4865,17 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/that-70s-night-pride-glam-rock-edition/",
     "dateUnix": 1816972200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
+  },
+  {
+    "title": "The Dollheads",
+    "date": "2027-07-30T20:00:00+01:00",
+    "venue": "Pipeline",
+    "link": "https://wegottickets.com/event/728132",
+    "dateUnix": 1816974000000,
+    "scrapedAt": "2026-12-18T09:12:29.478Z",
+    "scraper": "PipelineScraper"
   },
   {
     "title": "Komedia Comedy Club",
@@ -4865,7 +4883,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21103",
     "dateUnix": 1817510400000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4874,7 +4892,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21136",
     "dateUnix": 1817596800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4883,7 +4901,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21104",
     "dateUnix": 1818115200000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4892,7 +4910,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21137",
     "dateUnix": 1818201600000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4901,7 +4919,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21105",
     "dateUnix": 1818720000000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4910,7 +4928,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/komedia-comedy-club/?eid=21138",
     "dateUnix": 1818806400000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4919,7 +4937,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/fanna-fi-allah-sufi-qawwali/?eid=21996",
     "dateUnix": 1819756800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4928,7 +4946,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/sep-3-brighton-psych-fest-2027",
     "dateUnix": 1819929600000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.432Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -4937,7 +4955,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/brighton-psych-fest-2027/",
     "dateUnix": 1819976400000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -4946,7 +4964,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/brighton-psych-fest",
     "dateUnix": 1819980000000,
-    "scrapedAt": "2026-12-17T09:19:23.134Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -4955,7 +4973,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-brighton-moon-hop/?eid=21666",
     "dateUnix": 1820016000000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4964,7 +4982,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bring-your-own-baby-comedy-brighton/?eid=21910",
     "dateUnix": 1820275200000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -4973,7 +4991,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/dnb-orchestra",
     "dateUnix": 1820620800000,
-    "scrapedAt": "2026-12-17T09:19:25.699Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -4982,7 +5000,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/marti-pellow/",
     "dateUnix": 1821052800000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -4991,7 +5009,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-treason-show/?eid=21897",
     "dateUnix": 1821052800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5000,7 +5018,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/boss-drag-brunch/?eid=21739",
     "dateUnix": 1821225600000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5009,7 +5027,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lovers-ii-friends-90s-00s-day-party/?eid=21524",
     "dateUnix": 1821225600000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5018,7 +5036,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/jill-edwards-comedy-workshops-at-komedia-brighton/?eid=20786",
     "dateUnix": 1821484800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5027,7 +5045,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/sofie-hagen-i-think-some-of-this-is-my-fault/?eid=19782",
     "dateUnix": 1821657600000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5036,7 +5054,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/not-pet-shop-boys-actually",
     "dateUnix": 1821830400000,
-    "scrapedAt": "2026-12-17T09:19:25.699Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -5045,7 +5063,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/funny-women-live-in-brighton/?eid=21458",
     "dateUnix": 1821830400000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5054,7 +5072,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/micky-overman-dont-threaten-me-with-a-good-time/?eid=20926",
     "dateUnix": 1822176000000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5063,7 +5081,7 @@
     "venue": "Quarters",
     "link": "https://quartersbrighton.co.uk/whatson/robert-artkins-commitments",
     "dateUnix": 1822521600000,
-    "scrapedAt": "2026-12-17T09:19:25.699Z",
+    "scrapedAt": "2026-12-18T09:12:29.527Z",
     "scraper": "QuartersScraper"
   },
   {
@@ -5072,7 +5090,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/record-fair/?eid=21260",
     "dateUnix": 1822521600000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5081,7 +5099,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/paloma-faith/",
     "dateUnix": 1822608000000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -5090,7 +5108,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bring-your-own-baby-comedy-brighton/?eid=21911",
     "dateUnix": 1822694400000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5099,7 +5117,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/solve-along-a-murder-she-wrote/?eid=21922",
     "dateUnix": 1822780800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5108,7 +5126,7 @@
     "venue": "Concorde 2",
     "link": "https://www.concorde2.co.uk/event/china-crisis",
     "dateUnix": 1823022000000,
-    "scrapedAt": "2026-12-17T09:19:23.134Z",
+    "scrapedAt": "2026-12-18T09:12:26.855Z",
     "scraper": "ConcordeTwoScraper"
   },
   {
@@ -5117,7 +5135,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/stephen-k-amos-the-missing-lemon-meringue/?eid=21344",
     "dateUnix": 1823040000000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5126,7 +5144,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/belle-chen",
     "dateUnix": 1823279400076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -5135,7 +5153,7 @@
     "venue": "Hope & Ruin",
     "link": "https://www.hope.pub/event/laura-cox/",
     "dateUnix": 1823452200000,
-    "scrapedAt": "2026-12-17T09:19:24.610Z",
+    "scrapedAt": "2026-12-18T09:12:28.695Z",
     "scraper": "HopeRuinScraper"
   },
   {
@@ -5144,7 +5162,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/emer-maguire-underdog/?eid=21749",
     "dateUnix": 1823472000000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5153,7 +5171,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/abc/",
     "dateUnix": 1823644800000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -5162,7 +5180,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/comedy-club-4-kids/?eid=21735",
     "dateUnix": 1823644800000,
-    "scrapedAt": "2026-12-17T09:19:37.508Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5171,7 +5189,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/deacon-blue/",
     "dateUnix": 1823731200000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -5180,7 +5198,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/patrick-spicer-the-big-daddy-spice-tour/?eid=20923",
     "dateUnix": 1823731200000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5189,7 +5207,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/billy-ocean/",
     "dateUnix": 1823904000000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -5198,7 +5216,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/matt-richardson-bit-much-mate/?eid=20851",
     "dateUnix": 1823990400000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5207,7 +5225,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/boast-in-show/?eid=21777",
     "dateUnix": 1823990400000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5216,7 +5234,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/funny-women-live-in-brighton/?eid=21756",
     "dateUnix": 1824249600000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5225,7 +5243,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/texas/",
     "dateUnix": 1824508800000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -5234,7 +5252,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bring-your-own-baby-comedy-brighton/?eid=21912",
     "dateUnix": 1825113600000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5243,7 +5261,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/stuart-mitchell-life-support/?eid=21645",
     "dateUnix": 1825718400000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5252,7 +5270,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/the-australian-pink-floyd/",
     "dateUnix": 1825977600000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -5261,7 +5279,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/bat-out-of-hell/",
     "dateUnix": 1826064000000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -5270,7 +5288,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/the-brighton-moon-hop/?eid=21667",
     "dateUnix": 1826064000000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5279,7 +5297,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/deviants-market/?eid=20883",
     "dateUnix": 1826150400000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.378Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5288,7 +5306,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/solve-along-a-murder-she-wrote/?eid=21923",
     "dateUnix": 1826409600000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.379Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5297,7 +5315,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/we-saw-that-dont-die-on-that-hill/?eid=21884",
     "dateUnix": 1826496000000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.379Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5306,7 +5324,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/bros/",
     "dateUnix": 1827014400000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -5315,7 +5333,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/walter-trout",
     "dateUnix": 1827082800076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   },
   {
@@ -5324,7 +5342,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/sophie-ellis-bextor/",
     "dateUnix": 1827187200000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -5333,7 +5351,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/robin-morgan-silly-goose/?eid=20868",
     "dateUnix": 1827187200000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.379Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5342,7 +5360,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/boss-drag-brunch/?eid=21740",
     "dateUnix": 1827273600000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.379Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5351,7 +5369,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/funny-women-live-in-brighton/?eid=21462",
     "dateUnix": 1827273600000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.379Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5360,7 +5378,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/record-fair/?eid=21261",
     "dateUnix": 1827964800000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.379Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5369,7 +5387,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/bring-your-own-baby-comedy-brighton/?eid=21913",
     "dateUnix": 1828137600000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.379Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5378,7 +5396,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/comedy-club-4-kids/?eid=21734",
     "dateUnix": 1828483200000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.379Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5387,7 +5405,7 @@
     "venue": "Brighton Centre",
     "link": "https://brightoncentre.co.uk/whats-on/2027/the-human-league/",
     "dateUnix": 1828656000000,
-    "scrapedAt": "2026-12-17T09:19:28.426Z",
+    "scrapedAt": "2026-12-18T09:12:31.237Z",
     "scraper": "BrightonCentreScraper"
   },
   {
@@ -5396,7 +5414,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/boast-in-show/?eid=21778",
     "dateUnix": 1828828800000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.379Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5405,7 +5423,7 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/dec-16-quatermass-3",
     "dateUnix": 1828915200000,
-    "scrapedAt": "2026-12-17T09:19:37.212Z",
+    "scrapedAt": "2026-12-18T09:12:39.431Z",
     "scraper": "AlphabetScraper"
   },
   {
@@ -5414,7 +5432,7 @@
     "venue": "The Rose Hill",
     "link": "https://therosehill.co.uk/event/mehfil-e-rose-hill-rising-stars/",
     "dateUnix": 1829001600000,
-    "scrapedAt": "2026-12-17T09:19:27.387Z",
+    "scrapedAt": "2026-12-18T09:12:30.124Z",
     "scraper": "RoseHillScraper"
   },
   {
@@ -5423,8 +5441,17 @@
     "venue": "Alphabet",
     "link": "https://www.alphabetbrighton.com/listings/dec-17-1000-rabbits",
     "dateUnix": 1829001600000,
-    "scrapedAt": "2026-12-17T09:19:37.213Z",
+    "scrapedAt": "2026-12-18T09:12:39.431Z",
     "scraper": "AlphabetScraper"
+  },
+  {
+    "title": "Treehouse presents… Sailing Moon & Fred Hills Quartet",
+    "date": "Fri 18th Dec",
+    "venue": "The Rose Hill",
+    "link": "https://therosehill.co.uk/event/treehouse-presents-sailing-moon-fred-hills-quartet/",
+    "dateUnix": 1829088000000,
+    "scrapedAt": "2026-12-18T09:12:30.125Z",
+    "scraper": "RoseHillScraper"
   },
   {
     "title": "Lovers II Friends – 90s/00s Day Party",
@@ -5432,7 +5459,7 @@
     "venue": "Komedia",
     "link": "https://www.komedia.co.uk/shows/lovers-ii-friends-90s-00s-day-party/?eid=21525",
     "dateUnix": 1829088000000,
-    "scrapedAt": "2026-12-17T09:19:37.509Z",
+    "scrapedAt": "2026-12-18T09:12:39.379Z",
     "scraper": "KomediaScraper"
   },
   {
@@ -5441,7 +5468,7 @@
     "venue": "The Old Market",
     "link": "https://www.theoldmarket.com/shows/buena-vista-live",
     "dateUnix": 1833478200076,
-    "scrapedAt": "2026-12-17T09:19:33.669Z",
+    "scrapedAt": "2026-12-18T09:12:37.124Z",
     "scraper": "TheOldMarketScraper"
   }
 ]
